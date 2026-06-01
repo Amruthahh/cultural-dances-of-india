@@ -1,0 +1,46 @@
+/* General Styles */
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+  }
+  
+  /* Header */
+  header {
+    background-color: #000000;
+    color: white;
+    padding: 50px 0;
+  }
+  
+  header h1 {
+    font-size: 3rem;
+  }
+  
+  header p {
+    font-size: 1.25rem;
+    margin-top: 10px;
+  }
+  
+  /* Cards */
+  .card img {
+    height: 250px;
+    object-fit: contain;
+  }
+  
+  .card {
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.03);
+}
+
+.card {
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+  /* Footer */
+  footer {
+    background-color: #181818;
+    color: rgb(247, 247, 247);
+    padding: 10px 0;
+  }
+  
